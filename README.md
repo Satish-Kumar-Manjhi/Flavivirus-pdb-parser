@@ -116,8 +116,7 @@ This tool can be useful for:
 
 Satish Kumar Manjhi
 PhD Researcher  
-Computational Biology Lab  
-Dr. Raviprasad Aduri Lab
+Computational Biology Lab
 
 ---
 
